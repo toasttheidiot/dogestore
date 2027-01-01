@@ -1,0 +1,16 @@
+{
+ "name": "Dogestore",
+ "description": "Install-less app icons: pick an IPA, get an icon that opens it.",
+ "packages": [
+  {
+   "id": "com.toasttheidiot.dogestore",
+   "name": "Dogestore",
+   "version": "1.0",
+   "author": "you",
+   "description": "Fake an installed app from an IPA, without installd.",
+   "section": "SpringBoard",
+   "file": "packages/com.toasttheidiot.dogestore-1.0.json",
+   "sha256": "cc4b181bf8b52af0d216c7df23b0679236279ab4c15fc4e3242c0e6932402c82"
+  }
+ ]
+}
