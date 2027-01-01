@@ -1,5 +1,15 @@
 {
-    "name": "Dogestore",
-    "description": "Install-less app icons: pick an IPA, get an icon that opens it.",
-    "version": "1.0"
-  }
+  "id": "com.toasttheidiot.dogestore",
+  "name": "Dogestore",
+  "version": "1.0",
+  "author": "toasttheidiot",
+  "description": "Fake an installed app from an IPA, without installd.",
+  "section": "SpringBoard",
+  "prefs": [
+    { "key": "add",     "title": "Add app (IPA)", "kind": "switch", "default": false },
+    { "key": "rebuild", "title": "Rebuild all",   "kind": "switch", "default": false },
+    { "key": "clear",   "title": "Clear all",     "kind": "switch", "default": false },
+    { "key": "snap",    "title": "Seed blank snapshots", "kind": "switch", "default": true },
+    { "key": "note",    "title": "Spawn, unzip and foreground need the native helper (see README).", "kind": "note" }
+  ]
+}
